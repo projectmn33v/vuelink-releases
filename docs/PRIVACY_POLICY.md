@@ -1,6 +1,6 @@
 # Privacy Policy for VueLink
 
-**Applies to:** VueLink (`com.aistudio.vuelink.qrxmzt`) and optional companion **VueLink TV Helper** (`com.vuelink.helper`)  
+**Applies to:** VueLink (`com.mnbbvlabs.vuelink`) and optional companion **VueLink TV Helper** (`com.vuelink.helper`)  
 **Effective Date:** December 31, 2026  
 **Last Updated:** December 31, 2026  
 **Contact:** projectmn33v@gmail.com
