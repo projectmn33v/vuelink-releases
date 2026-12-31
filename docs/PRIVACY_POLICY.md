@@ -3,7 +3,7 @@
 **Applies to:** VueLink (`com.aistudio.vuelink.qrxmzt`) and optional companion **VueLink TV Helper** (`com.vuelink.helper`)  
 **Effective Date:** December 31, 2026  
 **Last Updated:** December 31, 2026  
-**Contact:** prawinskumar@gmail.com
+**Contact:** projectmn33v@gmail.com
 
 VueLink is a local-network, Bluetooth, and infrared universal remote control app for Android TV. **We do not operate cloud servers, do not require accounts, do not display ads, and do not sell or share personal information with third parties.**
 
@@ -29,7 +29,7 @@ VueLink is a local-network, Bluetooth, and infrared universal remote control app
 
 ## 4. Third-Party SDKs & Deletion
 
-VueLink includes **no ads**, **no analytics**, and **no third-party crash reporting SDKs**. Delete all local data anytime via **Android Settings → Apps → VueLink → Storage → Clear data**, or by uninstalling. For deletion of any feedback email you sent, contact **prawinskumar@gmail.com**.
+VueLink includes **no ads**, **no analytics**, and **no third-party crash reporting SDKs**. Delete all local data anytime via **Android Settings → Apps → VueLink → Storage → Clear data**, or by uninstalling. For deletion of any feedback email you sent, contact **projectmn33v@gmail.com**.
 
 ## 5. Children's Privacy
 
