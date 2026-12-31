@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — VueLink</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0f131a;
+      --card: #181e28;
+      --text: #e6ebf2;
+      --muted: #9aa7ba;
+      --accent: #6ea8fe;
+      --border: rgba(255, 255, 255, 0.1);
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f8fb;
+        --card: #ffffff;
+        --text: #161b22;
+        --muted: #57606a;
+        --accent: #1d5fd1;
+        --border: rgba(0, 0, 0, 0.08);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 56px;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.85rem; }
+    h2 { margin-top: 28px; font-size: 1.2rem; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 20px; }
+    a { color: var(--accent); }
+    ul { padding-left: 20px; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.94rem; }
+    th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      background: rgba(110, 168, 254, 0.16);
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    footer { margin-top: 32px; font-size: 0.88rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Privacy-First · Local Network Only</span>
+    <h1>Privacy Policy for VueLink</h1>
+    <p class="meta">
+      Applies to <strong>VueLink</strong> (<code>com.aistudio.vuelink.qrxmzt</code>) and the optional companion
+      <strong>VueLink TV Helper</strong> (<code>com.vuelink.helper</code>).<br />
+      Effective Date: December 31, 2026 &nbsp;·&nbsp; Last Updated: December 31, 2026
+    </p>
+
+    <p>
+      VueLink is a local-network, Bluetooth, and infrared universal remote control app for Android TV.
+      <strong>We do not operate cloud servers, do not require user accounts, do not display ads, and do not
+      sell or share your personal information with third parties or data brokers.</strong>
+    </p>
+
+    <h2>1. Information We Collect &amp; Process</h2>
+    <p>VueLink processes only the minimum data needed directly on your device and local Wi-Fi network to control your TV:</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Category</th>
+          <th>How It Is Used</th>
+          <th>Sent to Developer?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Local Network Discovery &amp; Pairing</strong></td>
+          <td>mDNS/LAN IP addresses, device names, pairing certificates, and optional 4-digit TV Helper PIN used strictly to connect directly to your TV over your home Wi-Fi.</td>
+          <td>No (stays on your device / LAN)</td>
+        </tr>
+        <tr>
+          <td><strong>Audio / Voice (Optional)</strong></td>
+          <td>When you tap the Mic button, microphone audio is either streamed directly to your paired TV over encrypted local Wi-Fi (Android TV Remote v2) or processed by Android's built-in <code>SpeechRecognizer</code> for on-phone dictation. Audio is never recorded to storage or sent to us.</td>
+          <td>No</td>
+        </tr>
+        <tr>
+          <td><strong>App Settings &amp; Preferences</strong></td>
+          <td>Remote layout, control mode, IR profiles, custom button maps, last paired TV name/IP, and volume estimate stored locally in Android DataStore.</td>
+          <td>No (device-only)</td>
+        </tr>
+        <tr>
+          <td><strong>Diagnostics Log (User-Initiated Only)</strong></td>
+          <td>An in-memory ring buffer keeps recent redacted connection events (IPs/secrets redacted). It is cleared when the app closes and is only shared if <em>you</em> explicitly tap Share, Copy, or Email Feedback.</td>
+          <td>Only if you manually email it</td>
+        </tr>
+        <tr>
+          <td><strong>Optional Support / Tips (UPI)</strong></td>
+          <td>If you choose to tip via "Buy me a Toffee", VueLink opens your installed UPI payment app using a standard Android Intent. We never receive card numbers, bank details, or UPI credentials.</td>
+          <td>Handled externally by your UPI app</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>2. Android Permissions Explained</h2>
+    <ul>
+      <li><strong>Internet, Wi-Fi State, Network State, Multicast:</strong> Discover and communicate directly with your Smart TV on your local network (ports 6466/6467 for Android TV Remote v2 and port 8765 for optional TV Helper).</li>
+      <li><strong>Bluetooth Connect / Scan (<code>neverForLocation</code>):</strong> Connect as a Bluetooth HID pointer/keyboard to your TV. Location is never derived from Bluetooth scans.</li>
+      <li><strong>Transmit IR:</strong> Send infrared signals on phones equipped with an IR blaster (optional hardware).</li>
+      <li><strong>Record Audio (Optional, Runtime):</strong> Used only when you actively press the Mic button for TV voice search or dictation.</li>
+      <li><strong>Vibrate:</strong> Tactile haptic feedback on button presses and touchpad gestures.</li>
+      <li><strong>Foreground Service &amp; Post Notifications:</strong> Keeps an active remote session and optional microphone/screen-off control alive with a visible notification.</li>
+    </ul>
+
+    <h2>3. Optional Companion: VueLink TV Helper</h2>
+    <p>
+      If you optionally install <strong>VueLink TV Helper</strong> (<code>com.vuelink.helper</code>) on your Android TV,
+      it listens solely on your local network (port 8765) protected by a user-entered 4-digit pairing PIN.
+      Its optional special permissions (Overlay for dimming, Write Settings for rotation, Accessibility for pointer gestures,
+      Notification Listener for forwarding TV notifications, and Media Projection for user-initiated screenshots/recordings)
+      operate exclusively inside your local home network and never transmit data to external servers.
+    </p>
+
+    <h2>4. Third-Party Services &amp; Analytics</h2>
+    <p>
+      VueLink contains <strong>no advertising SDKs</strong>, <strong>no analytics trackers</strong>, and
+      <strong>no third-party crash reporting SDKs</strong>. When you choose on-phone speech-to-text dictation or
+      open an external link (such as GitHub Releases or your UPI/email app), those external system/third-party apps
+      operate under their own privacy policies.
+    </p>
+
+    <h2>5. Data Retention &amp; Deletion</h2>
+    <p>
+      Because we do not store user data on remote servers, you can permanently delete all locally stored VueLink
+      preferences, pairing keys, and saved IR profiles at any time via
+      <strong>Android Settings → Apps → VueLink → Storage → Clear data</strong>, or by uninstalling the app.
+      If you voluntarily emailed us a diagnostic report or feedback, you may request deletion by emailing us below.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      VueLink is a general household utility intended for users aged 18 and older (or supervised household use).
+      We do not knowingly collect personal information from children under 13.
+    </p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy as features evolve. Any changes will be reflected by updating the
+      "Last Updated" date on this page.
+    </p>
+
+    <h2>8. Contact Us</h2>
+    <p>
+      For privacy questions or data deletion requests, contact the developer at:<br />
+      <strong>Email:</strong> <a href="mailto:prawinskumar@gmail.com">prawinskumar@gmail.com</a><br />
+      <strong>Releases &amp; Info:</strong> <a href="https://github.com/projectmn33v/vuelink-releases">github.com/projectmn33v/vuelink-releases</a>
+    </p>
+
+    <footer>
+      VueLink is an independent utility and is not affiliated with or endorsed by Google LLC, Vu Technologies, or any streaming service.
+    </footer>
+  </main>
+</body>
+</html>

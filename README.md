@@ -1,2 +1,10 @@
-# vuelink-releases
-Official public releases, TV Helper companion APK downloads, and Privacy Policy for VueLink — universal Wi-Fi, Bluetooth &amp; IR remote for Android TV.
+# VueLink — Official Releases & Documentation
+
+Universal Material You **Wi-Fi Remote v2**, **Bluetooth HID Air Mouse**, and **Infrared** remote control for Android TV.
+
+- **Downloads (Phone & TV Helper APKs):** [Latest Releases](https://github.com/projectmn33v/vuelink-releases/releases)
+- **Website:** https://projectmn33v.github.io/vuelink-releases/
+- **Privacy Policy:** https://projectmn33v.github.io/vuelink-releases/privacy-policy.html
+- **Support:** prawinskumar@gmail.com
+
+> This public repository hosts compiled release binaries and GitHub Pages documentation only. All rights reserved.
