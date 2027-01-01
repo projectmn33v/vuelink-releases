@@ -1,6 +1,6 @@
 # Privacy Policy for VueLink
 
-**Applies to:** VueLink (`com.mnbbvlabs.vuelink`) and optional companion **VueLink TV Helper** (`com.vuelink.helper`)  
+**Applies to:** VueLink (`com.mnbbvlabs.vuelink.remote`) and optional companion **VueLink TV Helper** (`com.mnbbvlabs.vuelink.helper`)  
 **Effective Date:** December 31, 2026  
 **Last Updated:** December 31, 2026  
 **Contact:** projectmn33v@gmail.com
@@ -25,7 +25,7 @@ VueLink is a local-network, Bluetooth, and infrared universal remote control app
 
 ## 3. Optional Companion: VueLink TV Helper
 
-`com.vuelink.helper` runs strictly on your home LAN (port `8765`, protected by a 4-digit PIN). Optional permissions (`SYSTEM_ALERT_WINDOW`, `WRITE_SETTINGS`, `BIND_ACCESSIBILITY_SERVICE`, `BIND_NOTIFICATION_LISTENER_SERVICE`, `MEDIA_PROJECTION`) operate solely for local TV control requested by the user and send no data to external servers.
+`com.mnbbvlabs.vuelink.helper` runs strictly on your home LAN (port `8765`, protected by a 4-digit PIN). Optional permissions (`SYSTEM_ALERT_WINDOW`, `WRITE_SETTINGS`, `BIND_ACCESSIBILITY_SERVICE`, `BIND_NOTIFICATION_LISTENER_SERVICE`, `MEDIA_PROJECTION`) operate solely for local TV control requested by the user and send no data to external servers.
 
 ## 4. Third-Party SDKs & Deletion
 
